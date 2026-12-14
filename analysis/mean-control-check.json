@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "episodes": 768,
+  "periods": 38400,
+  "source_score_replays": 768,
+  "scope": "Separate pre-inspection flow control; does not modify original primary"
+}

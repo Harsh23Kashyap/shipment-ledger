@@ -1,0 +1,23 @@
+{
+  "PROTOCOL.md": "d85eff10dd8395163d019d188f0b84c778ad229078832692b503a3e692a0c576",
+  "SOURCE_CONTRACT_PROTOCOL.md": "27d87cce2f28adcac752ea40fcafcefff3a44723c04ecd96435c1eacf8e73b41",
+  "build_cohort.py": "0d1153c15215da09131ff3bdb5408e322e87e106232ed3b2f739df3073da7628",
+  "check.py": "a4fecba65f6a3564d04cc7bad657a950d3007e0c40175dadacc5461cb075a0e8",
+  "data/ATTRIBUTION.md": "f32adce99eadfb0ce5631f8b683462bb511c0ba4372a71e7414945928a41d7e0",
+  "data/input-manifest.json": "b42e42a900bd45a4538398e3fbbd3302e099f32e24c36ab075c8d8ad655bb129",
+  "data/worlds.json": "4cd7907d966005ac383e772dc74004c1a67974af590a572065ed69f2f3c5e3ad",
+  "requirements.txt": "38a0084cb619d81c1581226d47a3846af869046b9b66a16c1ff04e4db529a174",
+  "source_contract.py": "dd90e9285768f3fc35dfd85933296453e98c07fbf3b95b34a56b479db8dae5d3",
+  "source_loader.py": "626df7f3ef183c8971070d85bb99074904e8cf749b2682bc3bf5902e3a6fb0d7",
+  "study.py": "3fce7a4d25caf23ffbddca0bbd9cc3d2d948d0a3d3f2efb90afca4a16c12c1b2",
+  "upstream/LICENSE": "4d290098b6f85c5b5febd67960acfec8e3e3c819bde6b20cfdc09ddfd0fca01f",
+  "upstream/PIN.json": "fea08b5b11ef493ef0abe557b2beb88361f58d7d97323681cfec86db2b8dcd3e",
+  "upstream/eval/evaluate_results.py": "3b180c08afc0e1bea150173b9e35a3fe0293c8e1a3b5337d00dd8478a406cf83",
+  "upstream/eval/policy_template.py": "8f35afbf4b80ac52ee1e68b5bed84c617294d0bad9c9d8b95a4efa8f0bea5e8a",
+  "upstream/eval/run_baseline_policy.py": "899942f3fe474d8311539ce51c719ea8a39265e55e2c5c821f056ea337ed8eb7",
+  "upstream/or_agent/core.py": "985b5ad871695c80978f38d247c8d431f15edc3e5abb0edfb6ea3027f32cc009",
+  "upstream/or_agent/envs/VendingMachine/env.py": "c173f4c954aaaeb6903aabc679b1a8eda05c2b6d8d649b91f93bfcfc2c4d5584",
+  "upstream/or_agent/envs/VendingMachine/wrapper.py": "1e4a5845ec182ff3fb855ab94d84a9f16b628a0b891152ccba7a60e03ed386b2",
+  "upstream/or_agent/state.py": "f9ee33c62d2b2aa01ffe7055727a7ffbfa6b5696ff69f80c5a612515ffb62fd0",
+  "upstream/scripts/run_or.py": "3aa2a0fa15fb41dd9f697b7e0e886ffe9d7338447ea9321b0160a2def7cea2f6"
+}

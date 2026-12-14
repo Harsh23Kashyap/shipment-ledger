@@ -1,0 +1,104 @@
+[
+  {
+    "method": "baseline",
+    "hidden_loss_prefix_actions_equal": true,
+    "future_demand_prefix_actions_equal": true,
+    "finite_actions": [
+      100,
+      100,
+      100,
+      0
+    ],
+    "lost_actions": [
+      100,
+      100,
+      100,
+      0
+    ]
+  },
+  {
+    "method": "envelope6",
+    "hidden_loss_prefix_actions_equal": true,
+    "future_demand_prefix_actions_equal": true,
+    "finite_actions": [
+      100,
+      100,
+      100,
+      0
+    ],
+    "lost_actions": [
+      100,
+      100,
+      100,
+      0
+    ]
+  },
+  {
+    "method": "rolling10",
+    "hidden_loss_prefix_actions_equal": true,
+    "future_demand_prefix_actions_equal": true,
+    "finite_actions": [
+      100,
+      100,
+      100,
+      0
+    ],
+    "lost_actions": [
+      100,
+      100,
+      100,
+      0
+    ]
+  },
+  {
+    "method": "rolling10_envelope6",
+    "hidden_loss_prefix_actions_equal": true,
+    "future_demand_prefix_actions_equal": true,
+    "finite_actions": [
+      100,
+      100,
+      100,
+      0
+    ],
+    "lost_actions": [
+      100,
+      100,
+      100,
+      0
+    ]
+  },
+  {
+    "method": "envelope12",
+    "hidden_loss_prefix_actions_equal": true,
+    "future_demand_prefix_actions_equal": true,
+    "finite_actions": [
+      100,
+      100,
+      100,
+      0
+    ],
+    "lost_actions": [
+      100,
+      100,
+      100,
+      0
+    ]
+  },
+  {
+    "method": "helper_information",
+    "hidden_loss_prefix_actions_equal": false,
+    "future_demand_prefix_actions_equal": true,
+    "finite_actions": [
+      100,
+      100,
+      100,
+      0
+    ],
+    "lost_actions": [
+      100,
+      100,
+      100,
+      100
+    ]
+  }
+]

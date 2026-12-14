@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "worlds": 768,
+  "arms": 7,
+  "episodes": 5376,
+  "period_rows": 268800,
+  "group_files": 11,
+  "precision": "12 significant digits; integer trace values preserved exactly; full float64 research arrays in repository"
+}

@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/TianyiPeng/InventoryBench",
+  "commit": "62b1f1162f19a41d428d47c6cd4ca431f098f6f3",
+  "unmodified_files": [
+    {
+      "path": "LICENSE",
+      "sha256": "4d290098b6f85c5b5febd67960acfec8e3e3c819bde6b20cfdc09ddfd0fca01f"
+    },
+    {
+      "path": "or_agent/core.py",
+      "sha256": "985b5ad871695c80978f38d247c8d431f15edc3e5abb0edfb6ea3027f32cc009"
+    },
+    {
+      "path": "or_agent/state.py",
+      "sha256": "f9ee33c62d2b2aa01ffe7055727a7ffbfa6b5696ff69f80c5a612515ffb62fd0"
+    },
+    {
+      "path": "or_agent/envs/VendingMachine/env.py",
+      "sha256": "c173f4c954aaaeb6903aabc679b1a8eda05c2b6d8d649b91f93bfcfc2c4d5584"
+    },
+    {
+      "path": "or_agent/envs/VendingMachine/wrapper.py",
+      "sha256": "1e4a5845ec182ff3fb855ab94d84a9f16b628a0b891152ccba7a60e03ed386b2"
+    },
+    {
+      "path": "scripts/run_or.py",
+      "sha256": "3aa2a0fa15fb41dd9f697b7e0e886ffe9d7338447ea9321b0160a2def7cea2f6"
+    },
+    {
+      "path": "eval/policy_template.py",
+      "sha256": "8f35afbf4b80ac52ee1e68b5bed84c617294d0bad9c9d8b95a4efa8f0bea5e8a"
+    },
+    {
+      "path": "eval/run_baseline_policy.py",
+      "sha256": "899942f3fe474d8311539ce51c719ea8a39265e55e2c5c821f056ea337ed8eb7"
+    },
+    {
+      "path": "eval/evaluate_results.py",
+      "sha256": "3b180c08afc0e1bea150173b9e35a3fe0293c8e1a3b5337d00dd8478a406cf83"
+    }
+  ],
+  "package_initializer_executed": false
+}

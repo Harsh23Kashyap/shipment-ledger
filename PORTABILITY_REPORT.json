@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "array_max_differences": {
+    "study.npz:trace": 0.0,
+    "study.npz:score": 0.0,
+    "mean-control.npz:trace": 0.0,
+    "mean-control.npz:score": 0.0
+  },
+  "rtol": 1e-10,
+  "atol": 1e-10,
+  "original_seals_and_assets_unchanged": true
+}

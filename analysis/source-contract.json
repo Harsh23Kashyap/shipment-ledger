@@ -1,0 +1,423 @@
+{
+  "pairs": 9,
+  "equal_history_pairs": 6,
+  "helper_unequal_pipeline_on_equal_history": 3,
+  "game_unequal_pipeline_on_equal_history": 0,
+  "rows": [
+    {
+      "size": 1,
+      "lead_pair": [
+        3,
+        "inf"
+      ],
+      "equal_visible_prefix": true,
+      "worlds": [
+        {
+          "hidden_lead": 3,
+          "game_on_hand": 0,
+          "game_in_transit": 1,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 1,
+            "previous_demand": 0.0,
+            "previous_order": 1,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": "inf",
+          "game_on_hand": 0,
+          "game_in_transit": 1,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 1,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": false,
+      "game_pipeline_equal": true
+    },
+    {
+      "size": 1,
+      "lead_pair": [
+        3,
+        4
+      ],
+      "equal_visible_prefix": true,
+      "worlds": [
+        {
+          "hidden_lead": 3,
+          "game_on_hand": 0,
+          "game_in_transit": 1,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 1,
+            "previous_demand": 0.0,
+            "previous_order": 1,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": 4,
+          "game_on_hand": 0,
+          "game_in_transit": 1,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 1,
+            "previous_demand": 0.0,
+            "previous_order": 1,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": true,
+      "game_pipeline_equal": true
+    },
+    {
+      "size": 1,
+      "lead_pair": [
+        0,
+        "inf"
+      ],
+      "equal_visible_prefix": false,
+      "worlds": [
+        {
+          "hidden_lead": 0,
+          "game_on_hand": 1,
+          "game_in_transit": 0,
+          "game_previous_arrivals": 1,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 1.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 1,
+            "previous_arrivals": 1,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": "inf",
+          "game_on_hand": 0,
+          "game_in_transit": 1,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 1,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": true,
+      "game_pipeline_equal": false
+    },
+    {
+      "size": 7,
+      "lead_pair": [
+        3,
+        "inf"
+      ],
+      "equal_visible_prefix": true,
+      "worlds": [
+        {
+          "hidden_lead": 3,
+          "game_on_hand": 0,
+          "game_in_transit": 7,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 7,
+            "previous_demand": 0.0,
+            "previous_order": 7,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": "inf",
+          "game_on_hand": 0,
+          "game_in_transit": 7,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 7,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": false,
+      "game_pipeline_equal": true
+    },
+    {
+      "size": 7,
+      "lead_pair": [
+        3,
+        4
+      ],
+      "equal_visible_prefix": true,
+      "worlds": [
+        {
+          "hidden_lead": 3,
+          "game_on_hand": 0,
+          "game_in_transit": 7,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 7,
+            "previous_demand": 0.0,
+            "previous_order": 7,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": 4,
+          "game_on_hand": 0,
+          "game_in_transit": 7,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 7,
+            "previous_demand": 0.0,
+            "previous_order": 7,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": true,
+      "game_pipeline_equal": true
+    },
+    {
+      "size": 7,
+      "lead_pair": [
+        0,
+        "inf"
+      ],
+      "equal_visible_prefix": false,
+      "worlds": [
+        {
+          "hidden_lead": 0,
+          "game_on_hand": 7,
+          "game_in_transit": 0,
+          "game_previous_arrivals": 7,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 7.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 7,
+            "previous_arrivals": 7,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": "inf",
+          "game_on_hand": 0,
+          "game_in_transit": 7,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 7,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": true,
+      "game_pipeline_equal": false
+    },
+    {
+      "size": 25,
+      "lead_pair": [
+        3,
+        "inf"
+      ],
+      "equal_visible_prefix": true,
+      "worlds": [
+        {
+          "hidden_lead": 3,
+          "game_on_hand": 0,
+          "game_in_transit": 25,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 25,
+            "previous_demand": 0.0,
+            "previous_order": 25,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": "inf",
+          "game_on_hand": 0,
+          "game_in_transit": 25,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 25,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": false,
+      "game_pipeline_equal": true
+    },
+    {
+      "size": 25,
+      "lead_pair": [
+        3,
+        4
+      ],
+      "equal_visible_prefix": true,
+      "worlds": [
+        {
+          "hidden_lead": 3,
+          "game_on_hand": 0,
+          "game_in_transit": 25,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 25,
+            "previous_demand": 0.0,
+            "previous_order": 25,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": 4,
+          "game_on_hand": 0,
+          "game_in_transit": 25,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 25,
+            "previous_demand": 0.0,
+            "previous_order": 25,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": true,
+      "game_pipeline_equal": true
+    },
+    {
+      "size": 25,
+      "lead_pair": [
+        0,
+        "inf"
+      ],
+      "equal_visible_prefix": false,
+      "worlds": [
+        {
+          "hidden_lead": 0,
+          "game_on_hand": 25,
+          "game_in_transit": 0,
+          "game_previous_arrivals": 25,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 25.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 25,
+            "previous_arrivals": 25,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        },
+        {
+          "hidden_lead": "inf",
+          "game_on_hand": 0,
+          "game_in_transit": 25,
+          "game_previous_arrivals": 0,
+          "helper_observation": {
+            "period": 2,
+            "current_date": "P2",
+            "on_hand_inventory": 0.0,
+            "in_transit_total": 0,
+            "previous_demand": 0.0,
+            "previous_order": 25,
+            "previous_arrivals": 0,
+            "profit_per_unit": 4.0,
+            "holding_cost_per_unit": 1.0
+          }
+        }
+      ],
+      "helper_pipeline_equal": true,
+      "game_pipeline_equal": false
+    }
+  ],
+  "scope": "Authored pinned-source interface preflight, not full benchmark or reported-paper reproduction"
+}

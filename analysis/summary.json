@@ -1,0 +1,721 @@
+{
+  "worlds": 768,
+  "episodes": 4608,
+  "period_decisions": 230400,
+  "methods": [
+    "baseline",
+    "envelope6",
+    "rolling10",
+    "rolling10_envelope6",
+    "envelope12",
+    "helper_information"
+  ],
+  "trace_columns": [
+    "on_hand",
+    "game_pending",
+    "reported_pending",
+    "effective_pending",
+    "recent_order_bound",
+    "order",
+    "arrivals",
+    "demand",
+    "sales",
+    "ending_inventory",
+    "reward"
+  ],
+  "score_columns": [
+    "raw_profit",
+    "unclipped_ratio",
+    "clipped_normalized_reward",
+    "service_level"
+  ],
+  "primary": {
+    "label": "released_stochastic_primary",
+    "cases": 240,
+    "mean_normalized_reward": {
+      "baseline": 0.10683438614338746,
+      "envelope6": 0.2914418145287803,
+      "rolling10": 0.11440680982667661,
+      "rolling10_envelope6": 0.2891171764920209,
+      "envelope12": 0.20112199557510677,
+      "helper_information": 0.4167955947679805
+    },
+    "candidate_mean_change": 0.18460742838539282,
+    "wins": 235,
+    "ties": 0,
+    "losses": 5,
+    "raw_profit_change": 11876.229166666666
+  },
+  "primary_cluster_count": 80,
+  "descriptive_cluster_bootstrap_interval": [
+    0.17451920551159297,
+    0.19424328351410922
+  ],
+  "bootstrap_replicates": 5000,
+  "groups": [
+    {
+      "label": "all_released_synthetic",
+      "cases": 720,
+      "mean_normalized_reward": {
+        "baseline": 0.4868551744910856,
+        "envelope6": 0.5483909839528832,
+        "rolling10": 0.5122797535694343,
+        "rolling10_envelope6": 0.5705165424578823,
+        "envelope12": 0.518284377634992,
+        "helper_information": 0.5901755773659499
+      },
+      "candidate_mean_change": 0.06153580946179761,
+      "wins": 235,
+      "ties": 480,
+      "losses": 5,
+      "raw_profit_change": 3958.7430555555557
+    },
+    {
+      "label": "released_promised_0",
+      "cases": 240,
+      "mean_normalized_reward": {
+        "baseline": 0.8178760214638595,
+        "envelope6": 0.8178760214638595,
+        "rolling10": 0.8573139666203896,
+        "rolling10_envelope6": 0.8573139666203896,
+        "envelope12": 0.8178760214638595,
+        "helper_information": 0.8178760214638595
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 240,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "released_promised_2",
+      "cases": 240,
+      "mean_normalized_reward": {
+        "baseline": 0.10683438614338746,
+        "envelope6": 0.2914418145287803,
+        "rolling10": 0.11440680982667661,
+        "rolling10_envelope6": 0.2891171764920209,
+        "envelope12": 0.20112199557510677,
+        "helper_information": 0.4167955947679805
+      },
+      "candidate_mean_change": 0.18460742838539282,
+      "wins": 235,
+      "ties": 0,
+      "losses": 5,
+      "raw_profit_change": 11876.229166666666
+    },
+    {
+      "label": "released_promised_4",
+      "cases": 240,
+      "mean_normalized_reward": {
+        "baseline": 0.53585511586601,
+        "envelope6": 0.53585511586601,
+        "rolling10": 0.5651184842612363,
+        "rolling10_envelope6": 0.5651184842612363,
+        "envelope12": 0.53585511586601,
+        "helper_information": 0.53585511586601
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 240,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "authored_actual_delay_8",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.4523684210906011,
+        "envelope6": 0.4893710386752111,
+        "rolling10": 0.44693346294544717,
+        "rolling10_envelope6": 0.4941658830360843,
+        "envelope12": 0.4523684210906011,
+        "helper_information": 0.4523684210906011
+      },
+      "candidate_mean_change": 0.037002617584609966,
+      "wins": 19,
+      "ties": 0,
+      "losses": 5,
+      "raw_profit_change": 3007.9583333333335
+    },
+    {
+      "label": "authored_actual_delay_12",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.28328887785732354,
+        "envelope6": 0.4364178767775706,
+        "rolling10": 0.29013347905464504,
+        "rolling10_envelope6": 0.4418799627051344,
+        "envelope12": 0.28328887785732354,
+        "helper_information": 0.28328887785732354
+      },
+      "candidate_mean_change": 0.15312899892024706,
+      "wins": 23,
+      "ties": 0,
+      "losses": 1,
+      "raw_profit_change": 8350.416666666666
+    },
+    {
+      "label": "p01_stationary_iid_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8848019000907308,
+        "envelope6": 0.8848019000907308,
+        "rolling10": 0.8818753734903536,
+        "rolling10_envelope6": 0.8818753734903536,
+        "envelope12": 0.8848019000907308,
+        "helper_information": 0.8848019000907308
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p01_stationary_iid_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.09494399732410791,
+        "envelope6": 0.28555738328794616,
+        "rolling10": 0.09830299601549432,
+        "rolling10_envelope6": 0.2812580890829027,
+        "envelope12": 0.19650845934744834,
+        "helper_information": 0.47718166972644815
+      },
+      "candidate_mean_change": 0.19061338596383823,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 8585.666666666666
+    },
+    {
+      "label": "p01_stationary_iid_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.7195836346938633,
+        "envelope6": 0.7195836346938633,
+        "rolling10": 0.6847100253620946,
+        "rolling10_envelope6": 0.6847100253620946,
+        "envelope12": 0.7195836346938633,
+        "helper_information": 0.7195836346938633
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p02_mean_increase_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8465954868299524,
+        "envelope6": 0.8465954868299524,
+        "rolling10": 0.8944282299760041,
+        "rolling10_envelope6": 0.8944282299760041,
+        "envelope12": 0.8465954868299524,
+        "helper_information": 0.8465954868299524
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p02_mean_increase_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.07865537024670065,
+        "envelope6": 0.22210368353932117,
+        "rolling10": 0.08733753327294376,
+        "rolling10_envelope6": 0.2530094652528094,
+        "envelope12": 0.14931311674003345,
+        "helper_information": 0.42879767068870817
+      },
+      "candidate_mean_change": 0.14344831329262053,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 11429.125
+    },
+    {
+      "label": "p02_mean_increase_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.7011948957820957,
+        "envelope6": 0.7011948957820957,
+        "rolling10": 0.7252818773206423,
+        "rolling10_envelope6": 0.7252818773206423,
+        "envelope12": 0.7011948957820957,
+        "helper_information": 0.7011948957820957
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p03_mean_decrease_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.7716706299792939,
+        "envelope6": 0.7716706299792939,
+        "rolling10": 0.8421790095284122,
+        "rolling10_envelope6": 0.8421790095284122,
+        "envelope12": 0.7716706299792939,
+        "helper_information": 0.7716706299792939
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p03_mean_decrease_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.14557128348281315,
+        "envelope6": 0.35157959945157685,
+        "rolling10": 0.1443366478817799,
+        "rolling10_envelope6": 0.309073220889003,
+        "envelope12": 0.2657447305689807,
+        "helper_information": 0.389293128368912
+      },
+      "candidate_mean_change": 0.2060083159687637,
+      "wins": 22,
+      "ties": 0,
+      "losses": 2,
+      "raw_profit_change": 8734.75
+    },
+    {
+      "label": "p03_mean_decrease_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.34220128226815244,
+        "envelope6": 0.34220128226815244,
+        "rolling10": 0.4652857376424315,
+        "rolling10_envelope6": 0.4652857376424315,
+        "envelope12": 0.34220128226815244,
+        "helper_information": 0.34220128226815244
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p04_increasing_trend_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.7085310222784047,
+        "envelope6": 0.7085310222784047,
+        "rolling10": 0.8401304473626768,
+        "rolling10_envelope6": 0.8401304473626768,
+        "envelope12": 0.7085310222784047,
+        "helper_information": 0.7085310222784047
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p04_increasing_trend_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.0837401776190984,
+        "envelope6": 0.18754169238202953,
+        "rolling10": 0.11727644833771617,
+        "rolling10_envelope6": 0.24558845006788455,
+        "envelope12": 0.12096742646879159,
+        "helper_information": 0.35578987965030223
+      },
+      "candidate_mean_change": 0.1038015147629311,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 30715.333333333332
+    },
+    {
+      "label": "p04_increasing_trend_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.5443797911261333,
+        "envelope6": 0.5443797911261333,
+        "rolling10": 0.678350211514875,
+        "rolling10_envelope6": 0.678350211514875,
+        "envelope12": 0.5443797911261333,
+        "helper_information": 0.5443797911261333
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p05_decreasing_trend_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.7457986618770643,
+        "envelope6": 0.7457986618770643,
+        "rolling10": 0.8706630176643478,
+        "rolling10_envelope6": 0.8706630176643478,
+        "envelope12": 0.7457986618770643,
+        "helper_information": 0.7457986618770643
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p05_decreasing_trend_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.14931887894408996,
+        "envelope6": 0.36022620584138276,
+        "rolling10": 0.13526598347360416,
+        "rolling10_envelope6": 0.31633810030723647,
+        "envelope12": 0.2679087018595575,
+        "helper_information": 0.339182109998712
+      },
+      "candidate_mean_change": 0.21090732689729277,
+      "wins": 21,
+      "ties": 0,
+      "losses": 3,
+      "raw_profit_change": 11279.041666666666
+    },
+    {
+      "label": "p05_decreasing_trend_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.2952641997554843,
+        "envelope6": 0.2952641997554843,
+        "rolling10": 0.4349505080621407,
+        "rolling10_envelope6": 0.4349505080621407,
+        "envelope12": 0.2952641997554843,
+        "helper_information": 0.2952641997554843
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p06_variance_change_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8303519953375199,
+        "envelope6": 0.8303519953375199,
+        "rolling10": 0.830871636954219,
+        "rolling10_envelope6": 0.830871636954219,
+        "envelope12": 0.8303519953375199,
+        "helper_information": 0.8303519953375199
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p06_variance_change_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.11129041701590679,
+        "envelope6": 0.29792458371141145,
+        "rolling10": 0.12393053897954974,
+        "rolling10_envelope6": 0.29772689209310027,
+        "envelope12": 0.20477877851648288,
+        "helper_information": 0.4504708038722757
+      },
+      "candidate_mean_change": 0.1866341666955047,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 9199.041666666666
+    },
+    {
+      "label": "p06_variance_change_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.5814303053056906,
+        "envelope6": 0.5814303053056906,
+        "rolling10": 0.5484603516986611,
+        "rolling10_envelope6": 0.5484603516986611,
+        "envelope12": 0.5814303053056906,
+        "helper_information": 0.5814303053056906
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p07_seasonal_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8411383166389029,
+        "envelope6": 0.8411383166389029,
+        "rolling10": 0.8442046332315299,
+        "rolling10_envelope6": 0.8442046332315299,
+        "envelope12": 0.8411383166389029,
+        "helper_information": 0.8411383166389029
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p07_seasonal_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.09981629120322583,
+        "envelope6": 0.3206912291357433,
+        "rolling10": 0.0987266249215814,
+        "rolling10_envelope6": 0.31404061818309326,
+        "envelope12": 0.205664194813977,
+        "helper_information": 0.44188376049474537
+      },
+      "candidate_mean_change": 0.22087493793251753,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 10724.0
+    },
+    {
+      "label": "p07_seasonal_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.5113055429826159,
+        "envelope6": 0.5113055429826159,
+        "rolling10": 0.5108692959786117,
+        "rolling10_envelope6": 0.5108692959786117,
+        "envelope12": 0.5113055429826159,
+        "helper_information": 0.5113055429826159
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p08_multi_changepoint_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8408461930652464,
+        "envelope6": 0.8408461930652464,
+        "rolling10": 0.8544975049783208,
+        "rolling10_envelope6": 0.8544975049783208,
+        "envelope12": 0.8408461930652464,
+        "helper_information": 0.8408461930652464
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p08_multi_changepoint_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.09835659996433666,
+        "envelope6": 0.29021393984007526,
+        "rolling10": 0.11196728614256406,
+        "rolling10_envelope6": 0.29558394606957283,
+        "envelope12": 0.19184125430306775,
+        "helper_information": 0.4187793328392682
+      },
+      "candidate_mean_change": 0.1918573398757386,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 8974.625
+    },
+    {
+      "label": "p08_multi_changepoint_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.558818260793797,
+        "envelope6": 0.558818260793797,
+        "rolling10": 0.5512154061779354,
+        "rolling10_envelope6": 0.5512154061779354,
+        "envelope12": 0.558818260793797,
+        "helper_information": 0.558818260793797
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p09_temp_spike_dip_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8299268161298237,
+        "envelope6": 0.8299268161298237,
+        "rolling10": 0.8400106156388047,
+        "rolling10_envelope6": 0.8400106156388047,
+        "envelope12": 0.8299268161298237,
+        "helper_information": 0.8299268161298237
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p09_temp_spike_dip_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.10083973857339378,
+        "envelope6": 0.309061880865005,
+        "rolling10": 0.11212030237876965,
+        "rolling10_envelope6": 0.29285911483257304,
+        "envelope12": 0.20013421733281533,
+        "helper_information": 0.4147644054307052
+      },
+      "candidate_mean_change": 0.2082221422916113,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 10567.375
+    },
+    {
+      "label": "p09_temp_spike_dip_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.472016119850791,
+        "envelope6": 0.472016119850791,
+        "rolling10": 0.45419632998516873,
+        "rolling10_envelope6": 0.45419632998516873,
+        "envelope12": 0.472016119850791,
+        "helper_information": 0.472016119850791
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p10_autocorrelated_promised_0",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.8790991924116557,
+        "envelope6": 0.8790991924116557,
+        "rolling10": 0.874279197379228,
+        "rolling10_envelope6": 0.874279197379228,
+        "envelope12": 0.8790991924116557,
+        "helper_information": 0.8790991924116557
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "p10_autocorrelated_promised_2",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.10581110706020157,
+        "envelope6": 0.2895179472333113,
+        "rolling10": 0.1148037368627628,
+        "rolling10_envelope6": 0.28569386814203357,
+        "envelope12": 0.2083590757999132,
+        "helper_information": 0.4518131866097283
+      },
+      "candidate_mean_change": 0.18370684017310976,
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "raw_profit_change": 8553.333333333334
+    },
+    {
+      "label": "p10_autocorrelated_promised_4",
+      "cases": 24,
+      "mean_normalized_reward": {
+        "baseline": 0.6323571261014759,
+        "envelope6": 0.6323571261014759,
+        "rolling10": 0.5978650988698039,
+        "rolling10_envelope6": 0.5978650988698039,
+        "envelope12": 0.6323571261014759,
+        "helper_information": 0.6323571261014759
+      },
+      "candidate_mean_change": 0.0,
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "raw_profit_change": 0.0
+    },
+    {
+      "label": "released_profit_1.0",
+      "cases": 240,
+      "mean_normalized_reward": {
+        "baseline": 0.3351294669631429,
+        "envelope6": 0.37481691050083116,
+        "rolling10": 0.3603137058336791,
+        "rolling10_envelope6": 0.40202721473064174,
+        "envelope12": 0.3598220101802004,
+        "helper_information": 0.3591132510494752
+      },
+      "candidate_mean_change": 0.039687443537688265,
+      "wins": 75,
+      "ties": 160,
+      "losses": 5,
+      "raw_profit_change": 285.8958333333333
+    },
+    {
+      "label": "released_profit_4.0",
+      "cases": 240,
+      "mean_normalized_reward": {
+        "baseline": 0.5046072628410526,
+        "envelope6": 0.5691081200000444,
+        "rolling10": 0.5397499515657442,
+        "rolling10_envelope6": 0.6002894644586251,
+        "envelope12": 0.5364504831967961,
+        "helper_information": 0.6235043485826527
+      },
+      "candidate_mean_change": 0.06450085715899184,
+      "wins": 80,
+      "ties": 160,
+      "losses": 0,
+      "raw_profit_change": 1694.2
+    },
+    {
+      "label": "released_profit_19.0",
+      "cases": 240,
+      "mean_normalized_reward": {
+        "baseline": 0.6208287936690612,
+        "envelope6": 0.7012479213577739,
+        "rolling10": 0.6367756033088793,
+        "rolling10_envelope6": 0.7092329481843802,
+        "envelope12": 0.6585806395279796,
+        "helper_information": 0.787909132465722
+      },
+      "candidate_mean_change": 0.08041912768871272,
+      "wins": 80,
+      "ties": 160,
+      "losses": 0,
+      "raw_profit_change": 9896.133333333333
+    }
+  ],
+  "scope": "Pinned synthetic operational extension, not frontier-model/human/full-paper reproduction; helper_information is privileged and not deployable."
+}

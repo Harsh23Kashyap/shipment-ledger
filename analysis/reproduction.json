@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "array_max_differences": {
+    "study.npz": {
+      "trace": 0.0,
+      "score": 0.0
+    },
+    "mean-control.npz": {
+      "trace": 0.0,
+      "score": 0.0
+    }
+  },
+  "summary_and_check_byte_identical": true,
+  "main_sealed_files": 21,
+  "additional_control_sealed_files": 6,
+  "timings_compared": false
+}
