@@ -12,3 +12,12 @@ h1{overflow-wrap:anywhere}.opening>*,.section-head>*,.case-controls>*{min-width:
   white-space: nowrap;
   border: 0;
 }
+
+.shipment-contract-key { display: none; }
+@media (max-width: 48rem) {
+  .shipment-contract-map text { display: none; }
+  .shipment-contract-map text.shipment-count { display: block; font-size: 24px; }
+  .shipment-contract-key { display: grid; gap: 0.5rem; margin: 0.5rem 0; font-size: 0.875rem; }
+  .shipment-contract-key dt { font-weight: 650; }
+  .shipment-contract-key dd { margin: 0; font-variant-numeric: tabular-nums; }
+}
